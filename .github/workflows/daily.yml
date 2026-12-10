@@ -27,6 +27,8 @@ jobs:
         continue-on-error: true
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+      - name: generate web exports
+        run: python generate_web_exports.py
       - name: commit aggregated data to main
         run: |
           git config user.name "bot"
