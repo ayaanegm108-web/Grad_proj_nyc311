@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests
+      - run: pip install requests numpy pandas
       - name: restore previous raw data
         run: |
           if git fetch origin rawdata --depth=1; then
